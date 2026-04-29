@@ -1,0 +1,17 @@
+{
+    "name": "乾坤喵八字推演",
+    "short_name": "乾坤喵",
+    "description": "乾坤喵八字排盘工具",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#122630",
+    "theme_color": "#122630",
+    "icons":[
+        {
+            "src": "icon.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
